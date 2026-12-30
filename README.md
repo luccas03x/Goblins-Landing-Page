@@ -46,6 +46,4 @@ O **COC-STATS** é um site fictício de estatísticas do **Clash of Clans**. Só
 
 ## 🙏 Créditos
 
-O goblin e o **Clash of Clans** são da [Supercell](https://supercell.com/). Esse é um projeto de fã, sem fins lucrativos e sem ligação com a empresa.
-
-As animações são da biblioteca [ScrollReveal](https://scrollrevealjs.org/), os ícones são do [Boxicons](https://boxicons.com/) e do [Remix Icon](https://remixicon.com/), e as fontes são do [Google Fonts](https://fonts.google.com/).
+O goblin e o **Clash of Clans** são da [Supercell](https://supercell.com/). As animações são da biblioteca [ScrollReveal](https://scrollrevealjs.org/), os ícones são do [Boxicons](https://boxicons.com/) e do [Remix Icon](https://remixicon.com/), e as fontes são do [Google Fonts](https://fonts.google.com/).
