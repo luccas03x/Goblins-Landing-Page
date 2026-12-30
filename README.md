@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://luccas03x.github.io/Goblins/"><strong>Acessar o site »</strong></a>
+  <a href="https://luccas03x.github.io/Goblins-Landing-Page/"><strong>Acessar o site »</strong></a>
 </p>
 
 <p align="center">
